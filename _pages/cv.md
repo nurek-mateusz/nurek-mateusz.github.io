@@ -11,8 +11,8 @@ redirect_from:
 
 Education
 ======
-- **Ph.D** in Computer Science, **Wroclaw University of Science and Technology**, Wroclaw, Poland, 2025 (expected)
-- **M.Sc.** in Computer Science, **Wroclaw University of Science and Technology**, Wroclaw, Poland 2019
+- **Ph.D** in Computer Science, **Wroclaw University of Science and Technology**, Wroclaw, Poland, 2026
+- **M.Sc.** in Computer Science, **Wroclaw University of Science and Technology**, Wroclaw, Poland, 2019
 - **B.Eng.** in Computer Science, **Silesian University of Technology**, Gliwice, Poland, 2017
 
 Research Visits
