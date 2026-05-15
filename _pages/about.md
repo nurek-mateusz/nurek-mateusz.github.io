@@ -8,4 +8,6 @@ redirect_from:
 author_profile: true
 ---
 
-I am Mateusz Nurek, a final-year PhD student in Computer Science at Wrocław University of Science and Technology in Poland, supervised by Prof. Radosław Michalski. I am a computer scientist by training, with a strong interest in interdisciplinary research that combines computer science and the social sciences. My main research areas are **temporal networks** and **social network analysis**. In my work, I explore how theories from cognitive science can support various network science problems, such as **temporal link prediction**, **opinion dynamics**, and **social learning**. Recently, I have also become interested in **higher-order link prediction**.
+I am Mateusz Nurek, a computer scientist with a strong interest in interdisciplinary research that combines complex networks and the social sciences. In March 2026, I received my PhD in Computer Science from Wroclaw University of Science and Technology in Poland, supervised by Prof. Radosław Michalski. My dissertation, Social Systems as Event Streams: A Cognitive Perspective on Temporal Networks, explored how cognitive theory can support the modeling and analysis of temporal social systems.
+
+My main research areas are **temporal networks**, **social network analysis**, **opinion dynamics**, and **link prediction**. Recently, I have also become interested in **higher-order link prediction**.
