@@ -176,7 +176,9 @@
   position: relative;
   min-width: 250px;
   background: var(--global-bg-color);
-  margin-left: 260px;
+  @include breakpoint($large) {
+    margin-left: 260px;
+  }
 
   a {
     display: block;
