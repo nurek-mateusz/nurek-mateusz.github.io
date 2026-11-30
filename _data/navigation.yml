@@ -22,4 +22,4 @@ main:
     
   - title: "CV"
     url: /files/CV_Mateusz_Nurek.pdf
-    download: true
+    new_tab: true
